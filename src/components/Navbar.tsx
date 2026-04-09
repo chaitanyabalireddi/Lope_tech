@@ -19,6 +19,7 @@ const Navbar = () => {
     { label: "Services", href: "#services" },
     { label: "Work", href: "#work" },
     { label: "About", href: "#about" },
+    { label: "Founder", href: "#founder" },
     { label: "Contact", href: "#contact" },
   ];
 

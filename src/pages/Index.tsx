@@ -4,6 +4,7 @@ import TrustedBy from "@/components/TrustedBy";
 import Services from "@/components/Services";
 import WhyLope from "@/components/WhyLope";
 import Portfolio from "@/components/Portfolio";
+import Founder from "@/components/Founder";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import MouseFollower from "@/components/MouseFollower";
@@ -18,6 +19,7 @@ const Index = () => {
       <Services />
       <WhyLope />
       <Portfolio />
+      <Founder />
       <Contact />
       <Footer />
     </main>
